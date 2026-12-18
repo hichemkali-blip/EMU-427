@@ -1,0 +1,5 @@
+OS: Windows 11 (10.0.26300)
+Machine / Architecture: AMD64
+Processor: AMD64 Family 25 Model 80 Stepping 0, AuthenticAMD
+Logical CPU Cores: 12
+Python Version: 3.12.4 (CPython)
